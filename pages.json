@@ -1,0 +1,121 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+			"path":"pages/cat/cat",
+			"style": {
+				"navigationBarTitleText": "心遇喵舍"
+			}
+		},
+		{
+			"path":"pages/cat/touch",
+			"style": {
+				"navigationBarTitleText": "心遇喵舍"
+			}
+		},
+		{
+			"path":"pages/cat/timekeeping",
+			"style": {
+				"navigationBarTitleText": "心遇喵舍"
+			}
+		},
+		{
+			"path":"pages/chat/chat",
+			"style": {
+				"navigationBarTitleText": "chat"
+			}
+		},
+		{
+			"path":"pages/knowledge/knowledge",
+			"style": {
+				"navigationBarTitleText": "心理科普"
+			}
+		},
+		{
+			"path":"pages/text/text",
+			"style": {
+				"navigationBarTitleText": "心理在线测评"
+			}
+		},
+		{
+			"path":"pages/text/daohang/daohang",
+			"style": {
+				"navigationBarTitleText": "心理在线测评"
+			}
+		},
+		{
+			"path":"pages/text/index/index",
+			"style": {
+				"navigationBarTitleText": "心理在线测评"
+			}
+		},
+		{
+			"path":"pages/text/index/test2",
+			"style": {
+				"navigationBarTitleText": "心理在线测评"
+			}
+		},
+		{
+			"path":"pages/text/index/test3",
+			"style": {
+				"navigationBarTitleText": "心理在线测评"
+			}
+		},
+		{
+			"path":"pages/text/index/test4",
+			"style": {
+				"navigationBarTitleText": "心理在线测评"
+			}
+		},
+		{
+			"path":"pages/text/index/test5",
+			"style": {
+				"navigationBarTitleText": "心理在线测评"
+			}
+		},
+		{
+			"path":"pages/text/index/test6",
+			"style": {
+				"navigationBarTitleText": "心理在线测评"
+			}
+		},
+		
+		{
+			"path":"pages/tree/tree",
+			"style": {
+				"navigationBarTitleText": "树洞"
+			}
+		},
+		{
+			"path":"pages/tree/community",
+			"style": {
+				"navigationBarTitleText": "树洞"
+			}
+		},
+		{
+			"path":"pages/tree/NewPost",
+			"style": {
+				"navigationBarTitleText": "树洞"
+			}
+		},
+
+		{
+		    "path": "pages/result/result",
+		    "style": {
+		        "navigationBarTitleText": "测评结果"
+		    }
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"uniIdRouter": {}
+}
